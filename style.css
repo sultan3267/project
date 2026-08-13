@@ -1,0 +1,98 @@
+
+h1 {
+    display: flex;
+    background-color: rgba(47, 212, 212, 0.781);
+    color: antiquewhite;
+    font-size: 20px;
+    margin-left: 120px;
+    border: 2px solid rgba(165, 52, 52, 0.726);
+    border-radius: 10px;
+    max-width: 300px;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+}
+body {
+    background-color: rgba(167, 204, 221, 0.856);
+    font-family: "Elms sans", sans-serif;
+}
+h2 {
+    color: azure;
+    position: relative;
+    left: 100px;
+}
+p {
+    color: blanchedalmond;
+}
+ol {
+    color: aquamarine;
+}
+.box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    height: 300px;
+    width: 700px;
+    border: 2px solid rosybrown;
+    background-color: rgba(115, 28, 197, 0.801);
+    flex-wrap: wrap;
+    align-content: center;
+}
+.rege {
+    background-color: rgb(6, 131, 131);
+    border: 1px solid rgb(6, 156, 99);
+    border-radius: 5px;
+}
+.header {
+    padding-block: 30px;
+    border-radius: 20px
+}
+.header__dih {
+    max-width: 1069px;
+    margin-inline: auto;
+    border-radius: 10px;
+}
+.header__hav {
+    display: flex;
+    justify-content: space-between;
+    
+}
+.header__list {
+    display: flex;
+    gap: 49px;
+    list-style: none;
+    font-weight: 700;
+    color: rgba(6, 226, 6, 0.904);
+    padding-left: 0px;
+    font-size: 25px;
+}
+a {
+    text-decoration: none;
+}
+.header__list-link {
+    color: rgba(158, 109, 4, 0.733);
+    border-bottom: 10px;
+}
+button {
+    font-family: inherit;
+}
+.header__button {
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    background: rgb(245, 222, 179);
+    padding-right: 100px;
+}
+.header__button:hover {
+    background-color: rgb(241, 200, 160);
+    transition: 0.3s, 0.3s;
+    transform: translateY(20px);
+}
+.header__list-link:hover {
+    color: rgb(207, 190, 34);
+    transition: 0.3s;
+}
+.kartinka {
+    width: 100px;
+    height: 100px;
+}
